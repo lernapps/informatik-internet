@@ -311,18 +311,20 @@ neuer Karte als Props, Beispiel-Adressen nur RFC 5737/2606.
 - [x] (skipped: Repository und Pages richtet der Orchestrator ein; die Vorschau unter lernapps.net/informatik-internet/pr-preview/pr-1/ läuft schon) Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Orchestrator: #502 ist veröffentlicht (Mensch: ja). PR #1 gemergt (5780d2c), Katalogeintrag in lernapps/apps#1009.
+- [x] (skipped: Der Orchestrator hat work als Squash-Commit 5780d2c in main gebracht) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] (skipped: Den Katalogeintrag hat der Orchestrator in lernapps/apps#1009 gemacht) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Orchestrator: #502 ist veröffentlicht. Katalogeintrag in lernapps/apps#1009.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -333,16 +335,25 @@ neuer Karte als Props, Beispiel-Adressen nur RFC 5737/2606.
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; alle Checkpoints bestanden (Recherche, Plan, Musterseite, Veröffentlichen); veröffentlicht als 5780d2c,
+Katalogeintrag durch den Orchestrator (lernapps/apps#1009).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+4 Nachrichten des Orchestrators nach der Bestätigung: Nachtrag 5 (Übungen eigenständig, Wege per Skript prüfen,
+geteilte Komponenten überall ansehen); Ja zur Musterseite mit drei Änderungen (Lösung „ein möglicher Weg“, Beschriftung
+≥ 12 px, Vorschau selbst ansehen); Bitte um Suchwörter, ids und Retro; Meldung „veröffentlicht“. Dazu die Freigabe von
+`init` durch den Menschen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- `init` war vom Auto-Modus blockiert; Recherche und Plan entstanden vorher im Scratchpad und wurden nach der Freigabe
+  über `lernapps plan` eingetragen.
+- Hilfskomponente `NetzKarte`: Der Build prüft jede `.vue` als Block-Komponente; ich habe die Typen lokal deklariert
+  (Werkzeug-Fund an den Orchestrator).
+- Aufgaben von `NetzWeg` und `UrlZerleger` gehen der Reihe nach statt zufällig, weil `tasks: { start: first }` sonst
+  mehrfach dieselbe Fahrt zeigte.
+- Repo, Pages, Merge und Katalogeintrag machte der Orchestrator; die Aufgaben dazu habe ich übersprungen.
+- Das Repo informatik-dateien konnte ich nicht lesen; der Dateipfad kommt aus der veröffentlichten Seite.
