@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-BMuk-3Yc.js"></script>
+    <script type="module" crossorigin src="../../assets/index-JVy8sf1F.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-BdRwwL6M.css">
+    <link rel="stylesheet" crossorigin href="../../assets/index-CJiCCQOO.css">
     <title>Client und Server – Wie das Internet funktioniert</title>
     <meta name="description" content="Wer fragt, wer antwortet: die Rollen von Client und Server, mit Beispielen." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -15,7 +15,7 @@
     <meta name="robots" content="noindex" />
   </head>
   <body>
-    <p class="explainer-diff-banner" role="status"><strong>Änderungsansicht: Vorschau dieser Version gegen die Basis</strong> (Basis 8c9a1e4) <button type="button" class="explainer-diff-toggle" data-off="Ohne Markierung ansehen" data-on="Mit Markierung ansehen" hidden>Ohne Markierung ansehen</button></p>
+    <p class="explainer-diff-banner" role="status"><strong>Änderungsansicht: Vorschau dieser Version gegen die Basis</strong> (Basis e259f1f) <button type="button" class="explainer-diff-toggle" data-off="Ohne Markierung ansehen" data-on="Mit Markierung ansehen" hidden>Ohne Markierung ansehen</button></p>
 <aside class="explainer-diff-bar" aria-labelledby="diff-bar-title">
 <h2 id="diff-bar-title">Änderungen</h2>
 <div class="explainer-diff-counts" aria-label="Änderungen dieser Seite"></div>
@@ -260,13 +260,14 @@ meinen Spielstand.“</li>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">In welcher Reihenfolge passiert das, wenn Lea eine Seite ansehen will?</legend>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>Leas Browser schickt eine Anfrage.</span> <select name="frage-anfrage-antwort-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
-<li><label><span>Der Server schickt die Seite als Antwort.</span> <select name="frage-anfrage-antwort-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
-<li><label><span>Router reichen die Anfrage zum Server.</span> <select name="frage-anfrage-antwort-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
-<li><label><span>Leas Browser zeigt die Seite.</span> <select name="frage-anfrage-antwort-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="0"><button type="button" class="question-handle" aria-label="Leas Browser schickt eine Anfrage. verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Leas Browser schickt eine Anfrage.</span><button type="button" class="question-move" data-move="-1" aria-label="Leas Browser schickt eine Anfrage. nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Leas Browser schickt eine Anfrage. nach unten" hidden>▼</button></li>
+<li data-item="2"><button type="button" class="question-handle" aria-label="Der Server schickt die Seite als Antwort. verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Der Server schickt die Seite als Antwort.</span><button type="button" class="question-move" data-move="-1" aria-label="Der Server schickt die Seite als Antwort. nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Der Server schickt die Seite als Antwort. nach unten" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="Router reichen die Anfrage zum Server. verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Router reichen die Anfrage zum Server.</span><button type="button" class="question-move" data-move="-1" aria-label="Router reichen die Anfrage zum Server. nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Router reichen die Anfrage zum Server. nach unten" hidden>▼</button></li>
+<li data-item="3"><button type="button" class="question-handle" aria-label="Leas Browser zeigt die Seite. verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Leas Browser zeigt die Seite.</span><button type="button" class="question-move" data-move="-1" aria-label="Leas Browser zeigt die Seite. nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Leas Browser zeigt die Seite. nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -330,7 +331,7 @@ meinen Spielstand.“</li>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-internet","app":"Wie das Internet funktioniert","root":"../../","repository":"lernapps/informatik-internet","revision":"8c9a1e4","page":{"title":"Client und Server","order":2}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-internet","app":"Wie das Internet funktioniert","root":"../../","repository":"lernapps/informatik-internet","revision":"e259f1f","page":{"title":"Client und Server","order":2}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
